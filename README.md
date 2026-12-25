@@ -2,6 +2,12 @@
 
 An immersive 3D birthday experience built with React, TypeScript, Vite, and React Three Fiber.
 
+## Live site
+
+https://roxlodoescode.github.io/Happy-Birthday-/
+
+The site is built and deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
+
 ## Requirements
 
 - Node.js 20.19+ or 22.12+
